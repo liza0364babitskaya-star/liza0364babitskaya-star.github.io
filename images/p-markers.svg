@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+<rect width="1000" height="1250" fill="#E8DCD3"/>
+<circle cx="500" cy="590" r="330" fill="#F5EDE6" opacity=".6"/>
+<path d="M110 760 C260 690 340 860 500 790 C660 720 740 890 900 810" fill="none" stroke="#7F8E70" stroke-width="7" stroke-linecap="round"/>
+<g fill="none" stroke-linecap="round">
+<circle cx="300" cy="690" r="52" stroke="#B4553B" stroke-width="14"/>
+<circle cx="500" cy="790" r="52" stroke="#8B6846" stroke-width="14"/>
+<circle cx="700" cy="720" r="52" stroke="#7F8E70" stroke-width="14"/>
+<circle cx="420" cy="560" r="52" stroke="#D8A99A" stroke-width="14"/>
+<circle cx="610" cy="590" r="52" stroke="#E8C77A" stroke-width="14"/>
+</g>
+<g fill="#B4553B"><circle cx="300" cy="638" r="14"/></g>
+<g fill="#8B6846"><circle cx="500" cy="842" r="14"/></g>
+<g fill="#7F8E70"><circle cx="700" cy="772" r="14"/></g>
+<g fill="#D8A99A"><circle cx="420" cy="508" r="14"/></g>
+<g fill="#C9A34E"><circle cx="610" cy="538" r="14"/></g>
+<text x="500" y="1090" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#6B6156" letter-spacing="6">МАРКЕРЫ · НАБОР 10 ШТ</text>
+</svg>

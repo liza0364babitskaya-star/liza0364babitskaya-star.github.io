@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+<rect width="1000" height="1250" fill="#E9D9B8"/>
+<circle cx="500" cy="600" r="330" fill="#F4E9D2" opacity=".6"/>
+<rect x="245" y="210" width="510" height="760" rx="8" fill="#FBF7EC"/>
+<rect x="245" y="210" width="42" height="760" rx="8" fill="#E3D4B4"/>
+<text x="520" y="360" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#2A241E">ТИХИЕ</text>
+<text x="520" y="425" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#2A241E">УЗОРЫ</text>
+<text x="520" y="470" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#8A7E6C" letter-spacing="5">12 СХЕМ ДЛЯ ВЯЗАНИЯ</text>
+<g fill="none" stroke="#B4553B" stroke-width="7" stroke-linecap="round">
+<path d="M330 620 C370 560 410 680 450 620 C490 560 530 680 570 620 C610 560 650 680 690 620"/>
+<path d="M330 720 C370 660 410 780 450 720 C490 660 530 780 570 720 C610 660 650 780 690 720"/>
+<path d="M330 820 C370 760 410 880 450 820 C490 760 530 880 570 820 C610 760 650 880 690 820"/>
+</g>
+<circle cx="500" cy="920" r="8" fill="#7F8E70"/>
+<text x="500" y="1100" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#6B6156" letter-spacing="6">ПЕЧАТНЫЙ БУКЛЕТ</text>
+</svg>

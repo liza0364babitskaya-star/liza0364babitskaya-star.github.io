@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+<rect width="1000" height="1250" fill="#DDE0D2"/>
+<circle cx="500" cy="580" r="340" fill="#EDEFE4" opacity=".55"/>
+<path d="M290 470 C290 300 710 300 710 470" fill="none" stroke="#A79B82" stroke-width="20" stroke-linecap="round"/>
+<path d="M250 470 L750 470 L790 1010 C792 1048 762 1078 724 1078 L276 1078 C238 1078 208 1048 210 1010 Z" fill="#C9BFA8"/>
+<path d="M250 560 L750 560" stroke="#A79B82" stroke-width="4" stroke-dasharray="12 12"/>
+<path d="M300 470 C330 520 670 520 700 470" fill="none" stroke="#8E836C" stroke-width="6"/>
+<rect x="380" y="700" width="240" height="120" rx="6" fill="#F3EDE0"/>
+<text x="500" y="752" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#4F4A41" letter-spacing="4">нить</text>
+<text x="500" y="790" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#8E836C" letter-spacing="3">HAND DYED · СПБ</text>
+<path d="M400 930 L600 930" stroke="#A79B82" stroke-width="4" stroke-dasharray="8 10"/>
+<text x="500" y="1170" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#6B6156" letter-spacing="6">ЛЬНЯНАЯ СУМКА</text>
+</svg>

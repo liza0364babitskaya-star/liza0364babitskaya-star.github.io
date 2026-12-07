@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+<rect width="1000" height="1250" fill="#E7E0D1"/>
+<circle cx="500" cy="560" r="320" fill="#F2ECDF" opacity=".55"/>
+<g transform="rotate(-24 500 625)">
+<path d="M170 740 L830 510" stroke="#8B6846" stroke-width="26" stroke-linecap="round"/>
+<path d="M830 510 L905 484" stroke="#8B6846" stroke-width="10" stroke-linecap="round"/>
+<circle cx="170" cy="740" r="26" fill="#B0895F"/>
+</g>
+<g transform="rotate(18 500 625)">
+<path d="M190 500 L840 760" stroke="#B0895F" stroke-width="26" stroke-linecap="round"/>
+<path d="M840 760 L915 789" stroke="#B0895F" stroke-width="10" stroke-linecap="round"/>
+<circle cx="190" cy="500" r="26" fill="#8B6846"/>
+</g>
+<path d="M120 880 C260 940 300 760 430 820 C560 880 520 1010 660 980 C800 950 840 840 920 880" fill="none" stroke="#B4553B" stroke-width="12" stroke-linecap="round"/>
+<path d="M120 880 C110 860 126 838 148 842" fill="none" stroke="#B4553B" stroke-width="12" stroke-linecap="round"/>
+<text x="500" y="1120" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#6B6156" letter-spacing="6">ОЛИВА · 30 СМ</text>
+</svg>
